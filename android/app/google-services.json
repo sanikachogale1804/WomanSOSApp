@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438749406300",
+    "project_id": "womansosapp",
+    "storage_bucket": "womansosapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438749406300:android:ce1280470a3b9518fcb299",
+        "android_client_info": {
+          "package_name": "com.womansosapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3VPw5tFKIeVsVvew2a-Edj65om4CbtNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
